@@ -1,6 +1,6 @@
 cask "imza" do
-  version "0.8.3"
-  sha256 "1f3e95c3e5810ba87472bcb30cc48b014bb3acb23388dede49dda328f48ae49b"
+  version "1.0.0"
+  sha256 "caaf077c084e92ea2ed0d49dec111ecb68a27f2061606a56bbaafbc0ebb611f7"
 
   url "https://github.com/umutsevdi/imza/releases/download/v#{version}/imza-#{version}-macos-arm64.pkg",
       verified: "github.com/umutsevdi/imza/"
